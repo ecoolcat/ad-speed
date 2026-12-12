@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Ad Speed for YouTube & Netflix",
+  "short_name": "Ad Speed",
+  "version": "1.0.6",
+  "description": "Plays YouTube and Netflix ads at up to 3× speed, then restores normal playback when the ad ends.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ad-speed@kham.tools",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Ad Speed",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtube-nocookie.com/*",
+        "*://*.netflix.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ad Speed for YouTube &amp; Netflix</title>
+    <meta
+      name="description"
+      content="A Firefox, Chrome, and Edge extension that plays YouTube and Netflix ads at 2× speed, then restores normal playback."
+    />
+    <link rel="icon" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <img src="assets/icon-128.png" alt="Ad Speed icon" width="96" height="96" />
+        <div>
+          <p class="eyebrow">Browser extension · 1.0.6</p>
+          <h1>Ad Speed</h1>
+          <p class="tagline">
+            YouTube &amp; Netflix ads at 2×,<br />
+            then back to normal playback.
+          </p>
+        </div>
+      </header>
+
+      <div class="buttons">
+        <a class="button primary" href="https://github.com/ecoolcat/ad-speed">View source</a>
+        <a class="button" href="https://github.com/ecoolcat/ad-speed/issues">Report an issue</a>
+        <a class="button" href="privacy.html">Privacy policy</a>
+      </div>
+
+      <p class="note">
+        Release 1.0.6 is being submitted to Firefox Add-ons, the Chrome Web Store,
+        and Microsoft Edge Add-ons. Store links will appear here once each listing
+        is approved.
+      </p>
+
+      <section>
+        <h2>What it does</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Ads at your speed</h3>
+            <p>Choose 1× to 3×; the default is 2×.</p>
+          </div>
+          <div class="card">
+            <h3>Back to normal</h3>
+            <p>Restores 1× when the ad ends, or the speed you were watching at.</p>
+          </div>
+          <div class="card">
+            <h3>YouTube &amp; Netflix</h3>
+            <p>Also works with YouTube embeds and YouTube Music.</p>
+          </div>
+          <div class="card">
+            <h3>Local only</h3>
+            <p>No accounts, analytics, network requests, or data collection.</p>
+          </div>
+        </div>
+        <p>
+          Ads are not blocked, skipped, or removed. They still play in full — just
+          faster. The extension only changes the HTML5 video playback rate.
+        </p>
+      </section>
+
+      <section>
+        <h2>Install for development</h2>
+        <p>Clone the source and build the three store packages:</p>
+        <pre><code>git clone https://github.com/ecoolcat/ad-speed.git
+cd ad-speed
+npm install
+npm run verify</code></pre>
+        <p>
+          Load <code>dist/firefox</code>, <code>dist/chrome</code>, or
+          <code>dist/edge</code> as an unpacked development extension. See the
+          <a href="https://github.com/ecoolcat/ad-speed#development-install">README</a>
+          for browser-specific steps.
+        </p>
+      </section>
+
+      <section>
+        <h2>Project</h2>
+        <ul>
+          <li>
+            <a href="https://github.com/ecoolcat/ad-speed">Source code and documentation</a>
+          </li>
+          <li>
+            <a href="https://github.com/ecoolcat/ad-speed/issues">Support and bug reports</a>
+          </li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="https://github.com/ecoolcat/ad-speed/blob/main/PUBLISHING.md">Release process</a></li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>MIT licensed. See the repository for the full license.</p>
+        <p>
+          Not affiliated with YouTube, Google, Netflix, Microsoft, or Mozilla.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

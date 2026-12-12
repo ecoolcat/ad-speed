@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Test and build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests, build, and Firefox lint
+        run: npm run verify
+
+      - name: Upload the store packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: ad-speed-packages
+          path: |
+            dist/ad-speed-*.zip
+            dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 30

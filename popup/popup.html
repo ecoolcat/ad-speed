@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ad Speed</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <img class="logo" src="../icons/icon-48.png" alt="" width="34" height="34" />
+        <div class="titles">
+          <h1>Ad Speed</h1>
+          <p>YouTube &amp; Netflix</p>
+        </div>
+        <label class="switch" title="Enable Ad Speed">
+          <input id="enabled" type="checkbox" />
+          <span class="track" aria-hidden="true"></span>
+          <span class="visually-hidden">Enable Ad Speed</span>
+        </label>
+      </header>
+
+      <div class="settings">
+        <div class="field">
+          <label for="adRate">Play ads at</label>
+          <div class="select-wrap">
+            <select id="adRate">
+              <option value="1">1×</option>
+              <option value="1.25">1.25×</option>
+              <option value="1.5">1.5×</option>
+              <option value="1.75">1.75×</option>
+              <option value="2">2×</option>
+              <option value="2.5">2.5×</option>
+              <option value="3">3×</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="afterAd">After each ad</label>
+          <div class="select-wrap">
+            <select id="afterAd">
+              <option value="reset">Back to 1×</option>
+              <option value="previous">Previous speed</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="status">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="status">Watching YouTube &amp; Netflix tabs</span>
+      </div>
+
+      <p class="tab-status" id="tabStatus">Checking this tab…</p>
+
+      <div class="activity" id="activity" hidden>
+        <div class="activity-title">Recent activity</div>
+        <ul class="activity-list" id="activityList"></ul>
+      </div>
+
+      <div class="diagnose">
+        <button class="diagnose-button" id="diagnose" type="button">
+          Ad playing but not detected? Copy diagnostics
+        </button>
+        <pre class="diagnostics" id="diagnostics" hidden></pre>
+      </div>
+
+      <details class="advanced">
+        <summary>Advanced</summary>
+        <label class="checkbox">
+          <input id="debug" type="checkbox" />
+          <span>Log ad detection details to the browser console</span>
+        </label>
+        <p class="advanced-hint">
+          The Recent activity list above updates without the console. For a
+          full log, open the Browser Console in Firefox or DevTools in
+          Chrome/Edge and look for messages starting with
+          <code>[Ad Speed]</code>.
+        </p>
+      </details>
+
+      <footer class="footer">
+        Ads still play in full — just faster. No data leaves your browser.
+      </footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
