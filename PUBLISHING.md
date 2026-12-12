@@ -105,10 +105,16 @@ keep working, and the listed 1.0.6 becomes the public version.
 ### Submit the listed version
 
 1. Sign in at <https://addons.mozilla.org/developers/>.
-2. Open **Ad Speed for YouTube & Netflix** → **Manage Status & Versions**.
-3. Click **Upload New Version**.
-4. When asked how to distribute it, click **Change** and choose **On this
-   site** instead of **On your own**.
+2. On **My Add-ons**, find **Ad Speed for YouTube & Netflix** and click
+   **New Version** (or open **More** → **Manage Status & Versions** and click
+   **Upload a New Version**).
+3. The upload page opens under the heading **Where to Host Version**. Because
+   1.0.5 was unlisted, it preselects **On your own**. Click the **Change**
+   link immediately to the right of that text.
+4. On the **How to Distribute this Version** page, select **On this site**
+   (subtitle: "Your submission is publicly listed on addons.mozilla.org") and
+   click **Continue**. This is the "On this site" switch. The upload page
+   should now read **On this site** under **Where to Host Version**.
 5. Upload:
    ```
    dist/ad-speed-firefox-1.0.6.zip
@@ -134,14 +140,20 @@ keep working, and the listed 1.0.6 becomes the public version.
 8. Submit for review. Automated validation is usually quick; listed add-ons
    can take longer if they are selected for manual review.
 
-### If the "Change" link loops
+### If the "Change" link is missing or loops
 
-Some developers have reported the distribution **Change** link sending them to
-**Submit a New Add-on**, which then rejects the package with “Duplicate add-on
-ID found.” Do **not** create a duplicate listing. Submit the version from the
-existing add-on's **Manage Status & Versions** page, and if the loop persists,
-contact AMO support with the add-on ID and the exact steps. The moderator
-guidance is explicit that a new add-on is not required.
+If **Change** sends you to **Submit a New Add-on**, do **not** continue: that
+flow rejects the package with “Duplicate add-on ID found.” Go back to the
+existing add-on instead. You can open the distribution page directly (replace
+`<slug>` with the slug shown in the Manage page URL):
+
+```
+https://addons.mozilla.org/en-US/developers/addon/<slug>/versions/submit/distribution
+```
+
+If the direct URL also fails, contact AMO support with the add-on ID
+(`ad-speed@kham.tools`) and the exact steps. The moderator guidance is explicit
+that a new add-on is not required.
 
 ### Data collection
 
