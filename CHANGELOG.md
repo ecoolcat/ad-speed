@@ -3,6 +3,12 @@
 All notable changes to Ad Speed are recorded here. The version in
 `package.json` and `manifest.json` is the single source of truth.
 
+## [1.0.7] — 2026-12-12
+
+Re-release with no code changes. 1.0.6 was accidentally uploaded to AMO as an
+unlisted version, and AMO reserves a version number per add-on across channels,
+so a listed 1.0.6 could no longer be uploaded.
+
 ## [1.0.6] — 2026-12-12
 
 First public release.

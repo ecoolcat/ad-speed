@@ -108,7 +108,7 @@ address. Do not publish a personal email in the listing copy or the repository.
 2. “Pick any ad speed from 1× to 3×.”
 3. “Live status shows when an ad is detected and which signal matched.”
 
-## Release notes — 1.0.6
+## Release notes — 1.0.7
 
 ```
 First public release.

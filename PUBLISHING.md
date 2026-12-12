@@ -10,7 +10,7 @@ review are the remaining manual work.
 - Issues and support: <https://github.com/ecoolcat/ad-speed/issues>
 - Public privacy policy: <https://ecoolcat.github.io/ad-speed/privacy.html>
 - CI: <https://github.com/ecoolcat/ad-speed/actions/workflows/ci.yml>
-- Release: <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.6>
+- Release: <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.7>
 
 GitHub Pages serves the site from the `docs/` directory on `main`. The extension
 packages do not include the repository docs or store assets.
@@ -19,18 +19,20 @@ packages do not include the repository docs or store assets.
 
 | Store | Package | Version | Status |
 | --- | --- | --- | --- |
-| Firefox / AMO | `dist/ad-speed-firefox-1.0.6.zip` | 1.0.6 | Ready to submit as a **listed** version |
-| Chrome Web Store | `dist/ad-speed-chrome-1.0.6.zip` | 1.0.6 | Ready to submit |
-| Microsoft Edge Add-ons | `dist/ad-speed-edge-1.0.6.zip` | 1.0.6 | Ready to submit |
+| Firefox / AMO | `dist/ad-speed-firefox-1.0.7.zip` | 1.0.7 | Ready to submit as a **listed** version |
+| Chrome Web Store | `dist/ad-speed-chrome-1.0.7.zip` | 1.0.7 | Ready to submit |
+| Microsoft Edge Add-ons | `dist/ad-speed-edge-1.0.7.zip` | 1.0.7 | Ready to submit |
 
-All three packages use **the same version, 1.0.6**. `package.json` is the single
+All three packages use **the same version, 1.0.7**. `package.json` is the single
 source of truth. `scripts/build.mjs` refuses to build if `manifest.json` differs,
 and writes the same version into every staged manifest. Chrome and Edge are
 therefore always identical in version to AMO.
 
 The GitHub repository, Pages site, and documentation were added after the 1.0.6
-packages were built. No extension code or manifest changed, so the release stays
-at **1.0.6**; there is no reason to burn a version number for repo-only work.
+packages were built, which did not justify a bump by itself. **1.0.7** exists
+because 1.0.6 was accidentally uploaded to AMO as an unlisted version: AMO
+reserves a version number per add-on across channels, and even a deleted version
+cannot be reused, so the listed upload needs a fresh number.
 
 Build and validate:
 
@@ -58,7 +60,7 @@ Verify the packages independently:
 ```sh
 cd dist
 sha256sum -c SHA256SUMS
-unzip -t ad-speed-firefox-1.0.6.zip
+unzip -t ad-speed-firefox-1.0.7.zip
 ```
 
 ## File permissions
@@ -80,18 +82,18 @@ artifacts even though `dist/` is 0755. That does not affect browser uploads or
 store review; it only matters if you serve the files from a local web server or
 share them with another account.
 
-## Versioning: why 1.0.6 and not 1.0.0
+## Versioning: why 1.0.7 and not 1.0.0
 
 The Firefox add-on already has the ID `ad-speed@kham.tools`, with **1.0.5**
 signed as an unlisted/self-distributed build. AMO will not accept a lower or
 reused version for the same add-on ID, so resetting Firefox to 1.0.0 is not
-possible on this listing. The reset was dropped, and all stores use **1.0.6**.
+possible on this listing. The reset was dropped, and all stores use **1.0.7**.
 
 If a 1.0.0 Firefox listing is ever mandatory, it requires a **new add-on ID, a
 new AMO listing, and reinstalling the extension** — the existing signed 1.0.5
 install will not update to a different ID. That is not recommended.
 
-Chrome and Edge are independent stores, but they intentionally use 1.0.6 too so
+Chrome and Edge are independent stores, but they intentionally use 1.0.7 too so
 support, release notes, and bug reports always refer to one version number.
 
 ## Firefox — addons.mozilla.org (AMO)
@@ -100,7 +102,15 @@ The existing add-on is unlisted at 1.0.5. Mozilla's current guidance (confirmed
 by an AMO moderator in December 2026) is that the same add-on can be moved to
 the public listing by uploading a **new version** and choosing **On this site**
 for distribution. A new add-on ID is not needed. Existing unlisted 1.0.5 users
-keep working, and the listed 1.0.6 becomes the public version.
+keep working, and the listed 1.0.7 becomes the public version.
+
+### The accidental unlisted 1.0.6
+
+Uploading 1.0.6 from the first upload page without clicking **Change** created
+an **unlisted** 1.0.6 version. AMO reserves version numbers per add-on across
+channels, and its duplicate check includes deleted versions, so 1.0.6 cannot be
+re-uploaded as listed even after deleting it. Delete or ignore the unlisted
+1.0.6 from **Manage Status & Versions**, then submit 1.0.7 as listed.
 
 ### Submit the listed version
 
@@ -117,16 +127,16 @@ keep working, and the listed 1.0.6 becomes the public version.
    should now read **On this site** under **Where to Host Version**.
 5. Upload:
    ```
-   dist/ad-speed-firefox-1.0.6.zip
+   dist/ad-speed-firefox-1.0.7.zip
    ```
-6. Keep the manifest version at **1.0.6**. AMO needs a version it has not seen.
+6. Keep the manifest version at **1.0.7**. AMO needs a version it has not seen.
 7. Complete the listing details (AMO opens the listing form after the channel
    change):
    - **Name:** Ad Speed for YouTube & Netflix
    - **Summary:** Play YouTube and Netflix ads at up to 3× speed, then restore
      normal playback automatically.
    - **Description:** use the text in `store/listing.md`.
-   - **Release notes:** use the 1.0.6 notes in `store/listing.md`.
+   - **Release notes:** use the 1.0.7 notes in `store/listing.md`.
    - **Category:** Productivity
    - **License:** MIT (the repository includes `LICENSE`)
    - **Privacy policy:** use
@@ -170,10 +180,10 @@ answer consistently in the AMO privacy section.
 
 ### Self-distributed XPI
 
-The previously signed 1.0.5 `.xpi` remains valid. Once the listed 1.0.6 is
-approved, AMO hosts the signed 1.0.6 XPI on the public listing; users can
+The previously signed 1.0.5 `.xpi` remains valid. Once the listed 1.0.7 is
+approved, AMO hosts the signed 1.0.7 XPI on the public listing; users can
 install it from AMO or download the file from the version page. A separate
-unlisted 1.0.6 signing is not required for the store release.
+unlisted 1.0.7 signing is not required for the store release.
 
 ## Chrome Web Store
 
@@ -194,7 +204,7 @@ New developer accounts can face longer review. The code itself is ready.
 1. Open the developer dashboard → **New item**.
 2. Upload:
    ```
-   dist/ad-speed-chrome-1.0.6.zip
+   dist/ad-speed-chrome-1.0.7.zip
    ```
 3. **Store listing:**
    - **Name:** Ad Speed for YouTube & Netflix
@@ -246,7 +256,7 @@ New developer accounts can face longer review. The code itself is ready.
 1. In Partner Center, create a new extension submission.
 2. Upload:
    ```
-   dist/ad-speed-edge-1.0.6.zip
+   dist/ad-speed-edge-1.0.7.zip
    ```
 3. **Store listing** (per language, e.g. `en-US`):
    - **Extension name:** Ad Speed for YouTube & Netflix
@@ -278,7 +288,7 @@ New developer accounts can face longer review. The code itself is ready.
 The code, packages, public repository, and privacy site are done. These account
 and submission steps remain:
 
-- [ ] **AMO:** upload 1.0.6, switch the version channel to **On this site**,
+- [ ] **AMO:** upload 1.0.7, switch the version channel to **On this site**,
       complete the listing, and submit for review.
 - [ ] **Chrome:** register/pay the US$5 fee, complete the trader declaration,
       upload the ZIP, fill the listing and privacy practices, submit.
@@ -298,8 +308,8 @@ and submission steps remain:
 - [x] **Support contact:** GitHub Issues at
       <https://github.com/ecoolcat/ad-speed/issues>. Use the developer account
       email only in store forms that require one.
-- [x] **GitHub release:** `v1.0.6` is tagged and published at
-      <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.6>. Store ZIPs
+- [x] **GitHub release:** `v1.0.7` is tagged and published at
+      <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.7>. Store ZIPs
       are intentionally not attached because the Firefox package is signed by
       AMO during submission.
 - [ ] **Post-approval:** install each store build on a clean profile and verify

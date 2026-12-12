@@ -13,7 +13,7 @@ faster. The extension only changes the HTML5 video playback rate.
 
 - **Source and issues:** <https://github.com/ecoolcat/ad-speed>
 - **Support:** <https://github.com/ecoolcat/ad-speed/issues>
-- **Release:** <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.6>
+- **Release:** <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.7>
 - **Privacy policy:** <https://ecoolcat.github.io/ad-speed/privacy.html>
 
 ## Features
@@ -29,14 +29,14 @@ faster. The extension only changes the HTML5 video playback rate.
 
 ## Install
 
-Store listings are being prepared. The first public release is **1.0.6** on all
+Store listings are being prepared. The first public release is **1.0.7** on all
 three stores.
 
 - **Firefox 140+** — install from [addons.mozilla.org](https://addons.mozilla.org/)
-  once the listed 1.0.6 release is approved. The signed 1.0.5 build installed
-  from file keeps working; install the 1.0.6 XPI from AMO to update.
-- **Chrome** — install from the Chrome Web Store once 1.0.6 is approved.
-- **Edge** — install from Microsoft Edge Add-ons once 1.0.6 is approved.
+  once the listed 1.0.7 release is approved. The signed 1.0.5 build installed
+  from file keeps working; install the 1.0.7 XPI from AMO to update.
+- **Chrome** — install from the Chrome Web Store once 1.0.7 is approved.
+- **Edge** — install from Microsoft Edge Add-ons once 1.0.7 is approved.
 
 Store links will be added to this README when the listings go live. See
 [PUBLISHING.md](PUBLISHING.md) for the release process and current status.

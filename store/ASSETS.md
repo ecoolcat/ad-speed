@@ -27,7 +27,7 @@ A single set of **1280×800** screenshots works for all three stores.
 
 The screenshot is composed from the **real popup UI captured from the Chrome
 build**, with the live status line reporting an actual detected YouTube ad
-(`v1.0.6 · YouTube · 2× · ad detected — player has .ad-showing`). It is not a
+(`v1.0.7 · YouTube · 2× · ad detected — player has .ad-showing`). It is not a
 mockup of the popup, and it contains no account names or personal data.
 
 If you regenerate any of these files under a restrictive umask, restore normal

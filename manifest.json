@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Ad Speed for YouTube & Netflix",
   "short_name": "Ad Speed",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Plays YouTube and Netflix ads at up to 3× speed, then restores normal playback when the ad ends.",
   "browser_specific_settings": {
     "gecko": {

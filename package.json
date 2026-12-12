@@ -1,6 +1,6 @@
 {
   "name": "ad-speed",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "private": true,
   "description": "Cross-browser extension that speeds up YouTube and Netflix ads, then restores playback.",
   "license": "MIT",
