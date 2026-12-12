@@ -13,6 +13,7 @@ faster. The extension only changes the HTML5 video playback rate.
 
 - **Source and issues:** <https://github.com/ecoolcat/ad-speed>
 - **Support:** <https://github.com/ecoolcat/ad-speed/issues>
+- **Release:** <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.6>
 - **Privacy policy:** <https://ecoolcat.github.io/ad-speed/privacy.html>
 
 ## Features

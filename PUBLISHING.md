@@ -10,6 +10,7 @@ review are the remaining manual work.
 - Issues and support: <https://github.com/ecoolcat/ad-speed/issues>
 - Public privacy policy: <https://ecoolcat.github.io/ad-speed/privacy.html>
 - CI: <https://github.com/ecoolcat/ad-speed/actions/workflows/ci.yml>
+- Release: <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.6>
 
 GitHub Pages serves the site from the `docs/` directory on `main`. The extension
 packages do not include the repository docs or store assets.
@@ -285,8 +286,10 @@ and submission steps remain:
 - [x] **Support contact:** GitHub Issues at
       <https://github.com/ecoolcat/ad-speed/issues>. Use the developer account
       email only in store forms that require one.
-- [ ] **GitHub release:** optional. Tag `v1.0.6` after the store packages are
-      confirmed, or attach them to a GitHub release if you want an archive.
+- [x] **GitHub release:** `v1.0.6` is tagged and published at
+      <https://github.com/ecoolcat/ad-speed/releases/tag/v1.0.6>. Store ZIPs
+      are intentionally not attached because the Firefox package is signed by
+      AMO during submission.
 - [ ] **Post-approval:** install each store build on a clean profile and verify
       ads at 2× and normal playback restored to 1×.
 
