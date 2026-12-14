@@ -150,6 +150,24 @@ re-uploaded as listed even after deleting it. Delete or ignore the unlisted
 8. Submit for review. Automated validation is usually quick; listed add-ons
    can take longer if they are selected for manual review.
 
+### Review timing
+
+A first public listing can be held for review before it appears; updates to an
+existing listing often go live immediately and are reviewed afterward. A
+submission made over a weekend may wait until reviewers pick it up on a business
+day. Two calendar days (one business day) is not a delay.
+
+- **Awaiting Review** is a normal queue status. Do not delete the version,
+  re-upload it, or submit a duplicate listing. Deletion does not free the
+  version number, so the replacement would have to be 1.0.8.
+- If the public page already shows **Add to Firefox**, the listing is live and
+  review is happening after publication. If it shows “not publicly listed” or
+  404, it is still queued.
+- If there is no change after **7–10 business days**, contact AMO support with
+  the add-on ID (`ad-speed@kham.tools`), the version (`1.0.7`), and the
+  submission date. Use the Developer Hub’s support link or
+  <https://support.mozilla.org/>.
+
 ### If the "Change" link is missing or loops
 
 If **Change** sends you to **Submit a New Add-on**, do **not** continue: that
@@ -288,8 +306,8 @@ New developer accounts can face longer review. The code itself is ready.
 The code, packages, public repository, and privacy site are done. These account
 and submission steps remain:
 
-- [ ] **AMO:** upload 1.0.7, switch the version channel to **On this site**,
-      complete the listing, and submit for review.
+- [ ] **AMO:** 1.0.7 submitted as **On this site**; awaiting review as of
+      2026-12-14.
 - [ ] **Chrome:** register/pay the US$5 fee, complete the trader declaration,
       upload the ZIP, fill the listing and privacy practices, submit.
 - [ ] **Edge:** create/verify the Partner Center developer account, upload the
