@@ -333,6 +333,19 @@ and submission steps remain:
 - [ ] **Post-approval:** install each store build on a clean profile and verify
       ads at 2× and normal playback restored to 1×.
 
+## Known non-issues
+
+Reports that look like Ad Speed bugs but are not:
+
+- **Playback freezes after right-clicking a video twice.** Traced on 2026-12-14
+  to a second add-on that also drives `video.playbackRate`
+  (*YouTube Ad Accelerator & Easy Speed Drag*). Disabling that add-on fixes the
+  freeze. Ad Speed adds no `contextmenu` listener and never calls `pause()` or
+  `play()`, so it cannot wedge the player this way. Verified by reproducing the
+  right-click sequence in Chromium and Firefox with and without Ad Speed, and by
+  confirming that a second click outside YouTube's menu never stalls playback.
+  This does **not** justify a version bump.
+
 ## Updating after release
 
 1. Bump `version` in **both** `package.json` and `manifest.json`.

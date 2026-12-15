@@ -168,6 +168,12 @@ matched, e.g. `Ad detected on netflix (ad text "Ad 1 of 2")`.
   Tighten or remove that signal and reload the page. On Netflix the watchdog
   restores 1× automatically after three minutes if the signal never clears.
   Toggle Ad Speed off to recover immediately.
+- **Playback freezes after right-clicking the video once or twice:** look for a
+  second ad-speed or playback-rate add-on. Two extensions driving
+  `video.playbackRate` on the same player fight over it, and the player can
+  wedge until the page reloads. Disable the other add-on and reload the tab. Ad
+  Speed has no `contextmenu` handler and never pauses or resumes playback, so it
+  cannot cause that freeze on its own.
 
 After loading an updated build, reload any open YouTube or Netflix tab so the
 new content script is used.
